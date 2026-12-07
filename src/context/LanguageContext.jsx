@@ -7,6 +7,7 @@ const translations = {
       home: "HOME",
       about: "ABOUT ME",
       skills: "SKILLS",
+      projects: "PROJECTS",
       contact: "CONTACT",
       resume: "MY CV",
     },
@@ -17,7 +18,7 @@ const translations = {
       location: "BRAZIL",
       availability: "OPEN TO WORK, INTERNSHIPS & PROJECTS",
       introduction:
-        "I design the systems behind digital products — reliable APIs, integrations and data flows connected to thoughtful web and mobile experiences.",
+        "I am enrolled in Software Engineering at PUC Minas and build APIs, data dashboards and web and mobile solutions.",
       aboutAction: "EXPLORE MY WORK",
       contactAction: "LET’S TALK",
       photoAlt: "Portrait of Jorge Moraes",
@@ -40,7 +41,7 @@ const translations = {
         "My main focus is back-end development: APIs, business rules, integrations, databases and reliable server-side solutions. I also build the web and mobile experiences that connect people to those systems.",
       questionTwo: "What makes your work different?",
       answerTwo:
-        "I combine strong technical foundations with creative problem-solving, adaptability and clear communication. I care about clean architecture, performance, maintainability and solutions that remain useful as they grow.",
+        "My experience as a technical teaching assistant at Colégio Cotemig strengthened my communication and problem-solving skills. I value clean architecture, maintainability and continuous learning.",
       closing:
         "Always learning, always improving and ready for the next challenge.",
       typing: "Jorge is typing",
@@ -98,6 +99,7 @@ const translations = {
       home: "INÍCIO",
       about: "SOBRE MIM",
       skills: "HABILIDADES",
+      projects: "PROJETOS",
       contact: "CONTATO",
       resume: "MEU CV",
     },
@@ -108,7 +110,7 @@ const translations = {
       location: "BRASIL",
       availability: "ABERTO A TRABALHOS, ESTÁGIOS E PROJETOS",
       introduction:
-        "Desenvolvo os sistemas por trás de produtos digitais — APIs confiáveis, integrações e fluxos de dados conectados a experiências web e mobile bem construídas.",
+        "Estou matriculado em Engenharia de Software na PUC Minas e desenvolvo APIs, dashboards de dados e soluções web e mobile.",
       aboutAction: "CONHEÇA MEU TRABALHO",
       contactAction: "VAMOS CONVERSAR",
       photoAlt: "Retrato de Jorge Moraes",
@@ -131,7 +133,7 @@ const translations = {
         "Meu foco principal é o desenvolvimento back-end: APIs, regras de negócio, integrações, bancos de dados e soluções confiáveis no servidor. Também desenvolvo as experiências web e mobile que conectam as pessoas a esses sistemas.",
       questionTwo: "Qual é o seu diferencial?",
       answerTwo:
-        "Combino fundamentos técnicos sólidos, resolução criativa de problemas, adaptabilidade e comunicação clara. Valorizo arquitetura limpa, performance, manutenção e soluções que continuam úteis conforme crescem.",
+        "Minha experiência anterior como monitor de professores técnicos no Colégio Cotemig fortaleceu minha comunicação e resolução de problemas. Valorizo arquitetura limpa, manutenção e aprendizado contínuo.",
       closing:
         "Sempre aprendendo, sempre evoluindo e pronto para o próximo desafio.",
       typing: "Jorge está digitando",

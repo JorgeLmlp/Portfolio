@@ -103,6 +103,7 @@ const MyHeader = () => {
         <a href="#home">{copy.nav.home}</a>
         <a href="#page2">{copy.nav.about}</a>
         <a href="#page4">{copy.nav.skills}</a>
+        <a href="#projects">{copy.nav.projects}</a>
         <a href="mailto:jorgelmlp2@gmail.com">{copy.nav.contact}</a>
       </nav>
 

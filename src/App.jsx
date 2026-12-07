@@ -4,6 +4,7 @@ import HomeText from "./components/HomeText";
 import { FooterHome } from "./components/FooterHome";
 import { Skills } from "./components/Skills";
 import { AboutText } from "./components/TextReveal";
+import { Projects } from "./components/Projects";
 import { SiteFooter } from "./components/SiteFooter";
 import { IntroLoader } from "./components/IntroLoader";
 
@@ -28,6 +29,7 @@ function App() {
           <Skills />
         </div>
       </section>
+      <Projects />
       <SiteFooter />
     </div>
   );

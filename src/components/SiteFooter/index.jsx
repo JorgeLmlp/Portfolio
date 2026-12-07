@@ -22,6 +22,7 @@ export const SiteFooter = () => {
           <a href="#home">{copy.nav.home}</a>
           <a href="#page2">{copy.nav.about}</a>
           <a href="#page4">{copy.nav.skills}</a>
+        <a href="#projects">{copy.nav.projects}</a>
         </div>
         <div>
           <span>{copy.footer.social}</span>

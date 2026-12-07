@@ -32,7 +32,7 @@ const HomeText = () => {
           <div className="home-summary">
             <p>{copy.home.introduction}</p>
             <div className="home-actions">
-              <a className="home-action-primary" href="#page2">
+              <a className="home-action-primary" href="#projects">
                 {copy.home.aboutAction}
               </a>
               <a href="mailto:jorgelmlp2@gmail.com">
